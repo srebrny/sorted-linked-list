@@ -1,0 +1,25 @@
+# Composer
+/vendor/
+
+# PHPUnit
+/build/
+.phpunit.result.cache
+.phpunit.cache/
+
+# PHPStan
+.phpstan/
+phpstan.neon.dist
+
+# PHP CodeSniffer
+.phpcs-cache
+
+# PHP CS Fixer
+.php-cs-fixer.cache
+
+# IDE
+/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+*~

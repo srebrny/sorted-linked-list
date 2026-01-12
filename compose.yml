@@ -1,0 +1,16 @@
+services:
+    php:
+        build:
+            context: .
+            dockerfile: Dockerfile
+        working_dir: /app
+        volumes:
+            - ./:/app
+
+    composer:
+        image: composer:latest
+        volumes:
+            - ./:/app
+            - ~/.composer:/root/.composer
+        environment:
+            - COMPOSER_ALLOW_SUPERUSER=1
